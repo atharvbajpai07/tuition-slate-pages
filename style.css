@@ -1,4 +1,4 @@
-:root { --paper: #f7f6f2; --card: #fff; --ink: #1c211e; --soft: #5f665f; --rule: #e4e2da; --green: #1f4d3a; --tint: #e6eee9; --marigold: #f6dc9a; }
+:root { --paper: #f5f6f2; --card: #fff; --ink: #1c211e; --soft: #5f665f; --rule: #e4e2da; --green: #2f5d4a; --tint: #e6eee9; --marigold: #f3e3bb; }
 * { box-sizing: border-box; }
 body { margin: 0; font: 18px/1.6 system-ui, "Noto Sans Devanagari", sans-serif; color: var(--ink); background: var(--paper); }
 header, main, footer { max-width: 60rem; margin: 0 auto; padding: 0 20px; }
