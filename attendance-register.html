@@ -1,20 +1,10 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Printable attendance register for tuition classes, any month</title><meta name="description" content="Make a monthly attendance register for your tuition batch. Type the names, choose the month and print it on A4. Free, and names stay on your phone or computer."><link rel="canonical" href="https://atharvbajpai07.github.io/tuition-slate-pages/attendance-register.html">
+<title>Printable attendance register for tuition classes, any month</title><meta name="description" content="Make a monthly attendance register for your tuition batch. Type the names, choose the month and print it on A4. Free, and names stay on your phone or computer."><link rel="canonical" href="https://atharvbajpai07.github.io/tuition-slate-pages/attendance-register.html"><meta name="theme-color" content="#23473a">
 <meta property="og:title" content="Printable attendance register for tuition classes, any month"><meta property="og:description" content="Make a monthly attendance register for your tuition batch. Type the names, choose the month and print it on A4. Free, and names stay on your phone or computer."><meta property="og:image" content="https://atharvbajpai07.github.io/tuition-slate-pages/share.jpg"><meta property="og:url" content="https://atharvbajpai07.github.io/tuition-slate-pages/attendance-register.html"><meta property="og:type" content="website">
-<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head><body>
-<header><a class="home" href="./"><img src="icon.png" width="40" height="40" alt="">Meri Tuition</a><a href="fee-reminder-message.html">Fee messages</a><a href="attendance-register.html">Attendance register</a><a href="hi.html" lang="hi">हिंदी</a></header>
-<main>
-<div class="noprint"><h1>Attendance register to print</h1>
-<p class="lead">Choose the month, type your students’ names and print. The names are not sent anywhere.</p>
-<label>Batch name <input id="batch" value="Class 10 evening" maxlength="60"></label>
-<label>Month <input id="month" type="month"></label>
-<label>Students, one on each line <textarea id="names" rows="6" placeholder="Aarav Gupta&#10;Diya Patel"></textarea></label>
-<button type="button" onclick="print()">Print or save as PDF</button></div>
-<div class="sheet"><h2 id="title"></h2><table id="grid"></table></div>
-<div class="noprint"><h2>How to fill it</h2><p>Write P for present and A for absent. Sundays are shaded. Count the P marks in the last column at the end of the month.</p>
-<p>Meri Tuition does the counting for you and shows parents the total. <a href="./">See the app</a>.</p></div>
-<script>
+<link rel="icon" href="icon.png"><link rel="preload" href="fonts/bold.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head><body>
+<div class="board"><header class="top wrap"><a class="brand" href="./"><img src="icon.png" width="38" height="38" alt="">Meri Tuition</a><a class="sub" href="fee-reminder-message.html">Fee messages</a><a class="sub" href="attendance-register.html">Attendance register</a><a class="lang" href="hi.html" lang="hi">हिंदी</a></header><div class="title wrap"><h1>Attendance register to print</h1><p class="lead">Choose the month, type your students’ names and print. The names are not sent anywhere.</p></div></div><div class="ledge" aria-hidden="true"></div>
+<main><div class="wrap desk"><div class="noprint"><label>Batch name <input id="batch" value="Class 10 evening" maxlength="60"></label><label>Month <input id="month" type="month"></label><label>Students, one on each line <textarea id="names" rows="7" placeholder="Aarav Gupta&#10;Diya Patel"></textarea></label><button type="button" onclick="print()">Print or save as PDF</button></div><div><div class="sheet"><h2 id="title"></h2><div class="scroll"><table id="grid"></table></div></div><p class="noprint" style="margin-top:22px;color:var(--soft);max-width:38em">Write P for present and A for absent. Sundays are shaded. Count the P marks in the last column at the end of the month.</p></div></div><div class="noprint"><section class="note"><div class="wrap band" style="padding-block:clamp(48px,6vw,80px)"><h2>Meri Tuition does the counting for you, and shows parents the total</h2><p style="margin-top:24px"><a class="button" href="./">See the app</a></p></div></section></div><script>
 const $ = id => document.getElementById(id), now = new Date()
 $('month').value = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0')
 function draw() {
@@ -29,4 +19,4 @@ for (const id of ['batch', 'month', 'names']) $(id).addEventListener('input', dr
 draw()
 </script>
 </main>
-<footer><a href="privacy-policy.html">Privacy policy</a><a href="delete-account.html">Delete account</a><a href="mailto:atharvbajpai107@gmail.com">Contact</a></footer></body></html>
+<footer><div class="ledge" aria-hidden="true"></div><div class="wrap"><h2>Less register, more teaching.</h2><p>Coming soon to Google Play</p><div class="links"><a href="privacy-policy.html">Privacy policy</a><a href="delete-account.html">Delete account</a><a href="mailto:atharvbajpai107@gmail.com">Contact</a><a href="hi.html">हिंदी</a></div></div></footer></body></html>
