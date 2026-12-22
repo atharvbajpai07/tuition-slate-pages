@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tuition fee reminder messages for parents, in English and Hindi</title><meta name="description" content="Polite tuition fee reminder messages to copy and send on WhatsApp: before the due date, late fees, fee received and fee increase. English and Hindi."><link rel="canonical" href="https://atharvbajpai07.github.io/tuition-slate-pages/fee-reminder-message.html">
+<meta property="og:title" content="Tuition fee reminder messages for parents, in English and Hindi"><meta property="og:description" content="Polite tuition fee reminder messages to copy and send on WhatsApp: before the due date, late fees, fee received and fee increase. English and Hindi."><meta property="og:image" content="https://atharvbajpai07.github.io/tuition-slate-pages/share.jpg"><meta property="og:url" content="https://atharvbajpai07.github.io/tuition-slate-pages/fee-reminder-message.html"><meta property="og:type" content="website">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head><body>
+<header><a class="home" href="./"><img src="icon.png" width="40" height="40" alt="">Tuition Slate</a><a href="fee-reminder-message.html">Fee messages</a><a href="attendance-register.html">Attendance register</a><a href="hi.html" lang="hi">हिंदी</a></header>
+<main>
+<h1>Tuition fee reminder messages</h1>
+<p class="lead">Copy a message, fill in the parts in [brackets] and send it on WhatsApp. Each one is in English and Hindi.</p>
+<h2>Before the due date</h2><div class="msg" lang="en"><p>Hello ji, this is a reminder that [child]’s tuition fee of ₹[amount] for [month] is due on [date]. Thank you.
+- [your name]</p><button type="button">Copy</button></div><div class="msg" lang="hi"><p>नमस्ते जी, [बच्चे का नाम] की [महीना] की ट्यूशन फ़ीस ₹[राशि] [तारीख़] तक देनी है। धन्यवाद।
+- [आपका नाम]</p><button type="button">कॉपी करें</button></div><h2>On the due date</h2><div class="msg" lang="en"><p>Hello ji, [child]’s tuition fee of ₹[amount] for [month] is due today. If you have already paid, please ignore this message.
+- [your name]</p><button type="button">Copy</button></div><div class="msg" lang="hi"><p>नमस्ते जी, [बच्चे का नाम] की [महीना] की ट्यूशन फ़ीस ₹[राशि] आज देनी है। अगर आप दे चुके हैं तो इस संदेश पर ध्यान न दें।
+- [आपका नाम]</p><button type="button">कॉपी करें</button></div><h2>A few days late</h2><div class="msg" lang="en"><p>Hello ji, I have not yet received [child]’s tuition fee of ₹[amount] for [month]. Could you please send it this week? If there is any difficulty, please call me.
+- [your name]</p><button type="button">Copy</button></div><div class="msg" lang="hi"><p>नमस्ते जी, [बच्चे का नाम] की [महीना] की ट्यूशन फ़ीस ₹[राशि] अभी नहीं मिली है। कृपया इस हफ़्ते भेज दें। कोई परेशानी हो तो मुझे फ़ोन कर लें।
+- [आपका नाम]</p><button type="button">कॉपी करें</button></div><h2>Two months pending</h2><div class="msg" lang="en"><p>Hello ji, [child]’s tuition fee is pending for [month 1] and [month 2], ₹[total] in all. Please let me know by [date] when you can pay. We can also split it into two parts.
+- [your name]</p><button type="button">Copy</button></div><div class="msg" lang="hi"><p>नमस्ते जी, [बच्चे का नाम] की [महीना 1] और [महीना 2] की फ़ीस बाकी है, कुल ₹[राशि]। कृपया [तारीख़] तक बताएँ कि कब दे पाएँगे। चाहें तो दो हिस्सों में दे सकते हैं।
+- [आपका नाम]</p><button type="button">कॉपी करें</button></div><h2>Fee received</h2><div class="msg" lang="en"><p>Hello ji, I have received ₹[amount] for [child]’s [month] tuition fee. Thank you.
+- [your name]</p><button type="button">Copy</button></div><div class="msg" lang="hi"><p>नमस्ते जी, [बच्चे का नाम] की [महीना] की फ़ीस ₹[राशि] मिल गई है। धन्यवाद।
+- [आपका नाम]</p><button type="button">कॉपी करें</button></div><h2>Fee going up</h2><div class="msg" lang="en"><p>Hello ji, from [month] the monthly tuition fee will be ₹[new amount] instead of ₹[old amount]. Please call me if you would like to talk about it.
+- [your name]</p><button type="button">Copy</button></div><div class="msg" lang="hi"><p>नमस्ते जी, [महीना] से महीने की ट्यूशन फ़ीस ₹[पुरानी राशि] की जगह ₹[नई राशि] होगी। इस बारे में बात करनी हो तो मुझे फ़ोन करें।
+- [आपका नाम]</p><button type="button">कॉपी करें</button></div>
+<h2>Three things that help</h2>
+<ul><li>Send the first message two or three days before the date, not after it.</li><li>Always write the month and the amount, so nobody has to ask.</li><li>Send it to the parent alone, not to the batch group.</li></ul>
+<p>Tuition Slate keeps the list of who has paid and sends the reminder for you. <a href="./">See the app</a>.</p>
+<script>
+document.addEventListener('click', async e => {
+  const b = e.target.closest('.msg button'); if (!b) return
+  const p = b.previousElementSibling, was = b.textContent
+  try { await navigator.clipboard.writeText(p.textContent); b.textContent = p.parentElement.lang === 'hi' ? 'कॉपी हो गया' : 'Copied' }
+  catch { getSelection().selectAllChildren(p); return }
+  setTimeout(() => (b.textContent = was), 2000)
+})
+</script>
+</main>
+<footer><a href="privacy-policy.html">Privacy policy</a><a href="delete-account.html">Delete account</a><a href="mailto:atharvbajpai107@gmail.com">Contact</a></footer></body></html>

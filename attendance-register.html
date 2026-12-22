@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Printable attendance register for tuition classes, any month</title><meta name="description" content="Make a monthly attendance register for your tuition batch. Type the names, choose the month and print it on A4. Free, and names stay on your phone or computer."><link rel="canonical" href="https://atharvbajpai07.github.io/tuition-slate-pages/attendance-register.html">
+<meta property="og:title" content="Printable attendance register for tuition classes, any month"><meta property="og:description" content="Make a monthly attendance register for your tuition batch. Type the names, choose the month and print it on A4. Free, and names stay on your phone or computer."><meta property="og:image" content="https://atharvbajpai07.github.io/tuition-slate-pages/share.jpg"><meta property="og:url" content="https://atharvbajpai07.github.io/tuition-slate-pages/attendance-register.html"><meta property="og:type" content="website">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head><body>
+<header><a class="home" href="./"><img src="icon.png" width="40" height="40" alt="">Tuition Slate</a><a href="fee-reminder-message.html">Fee messages</a><a href="attendance-register.html">Attendance register</a><a href="hi.html" lang="hi">हिंदी</a></header>
+<main>
+<div class="noprint"><h1>Attendance register to print</h1>
+<p class="lead">Choose the month, type your students’ names and print. The names are not sent anywhere.</p>
+<label>Batch name <input id="batch" value="Class 10 evening" maxlength="60"></label>
+<label>Month <input id="month" type="month"></label>
+<label>Students, one on each line <textarea id="names" rows="6" placeholder="Aarav Gupta&#10;Diya Patel"></textarea></label>
+<button type="button" onclick="print()">Print or save as PDF</button></div>
+<div class="sheet"><h2 id="title"></h2><table id="grid"></table></div>
+<div class="noprint"><h2>How to fill it</h2><p>Write P for present and A for absent. Sundays are shaded. Count the P marks in the last column at the end of the month.</p>
+<p>Tuition Slate does the counting for you and shows parents the total. <a href="./">See the app</a>.</p></div>
+<script>
+const $ = id => document.getElementById(id), now = new Date()
+$('month').value = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0')
+function draw() {
+  const [y, m] = $('month').value.split('-').map(Number); if (!y || !m) return
+  const days = new Date(y, m, 0).getDate(), names = $('names').value.split('\n').map(s => s.trim()).filter(Boolean)
+  while (names.length < 15) names.push('')
+  $('title').textContent = ($('batch').value.trim() || 'Attendance') + ', ' + new Date(y, m - 1).toLocaleDateString('en-IN', { month: 'long', year: 'numeric' })
+  const row = (tag, first, cell, last) => { const tr = document.createElement('tr'); for (let d = 0; d <= days + 1; d++) { const c = document.createElement(tag); c.textContent = d === 0 ? first : d > days ? last : cell(d); if (d > 0 && d <= days && new Date(y, m - 1, d).getDay() === 0) c.className = 'sun'; tr.append(c) } return tr }
+  $('grid').replaceChildren(row('th', 'Name', d => d, 'Total'), ...names.map(n => row('td', n, () => '', '')))
+}
+for (const id of ['batch', 'month', 'names']) $(id).addEventListener('input', draw)
+draw()
+</script>
+</main>
+<footer><a href="privacy-policy.html">Privacy policy</a><a href="delete-account.html">Delete account</a><a href="mailto:atharvbajpai107@gmail.com">Contact</a></footer></body></html>
